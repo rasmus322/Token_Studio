@@ -7,9 +7,10 @@
   "exclude": [],
 
   "compilerOptions": {
-    // Vitest runs in a different environment than the application code.
-    // Adjust lib and types accordingly.
-    "lib": [],
+    // Tests run in Node with jsdom, so they get the same language features
+    // as the application. An empty `lib` silently strips ES2021+ methods
+    // such as String.prototype.replaceAll.
+    "lib": ["es2022", "dom", "dom.iterable"],
     "types": ["node", "jsdom"],
 
     // `vue-tsc --build` produces a .tsbuildinfo file for incremental type-checking.
