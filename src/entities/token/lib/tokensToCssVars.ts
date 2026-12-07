@@ -7,7 +7,7 @@ import type {
   TokenValue,
 } from '../model/types'
 
-import { formatColor } from '@shared/lib/color'
+import { formatColor } from '@shared/lib'
 
 import { toCssVarName } from './normalizeName'
 import { resolveAliases } from './resolveAliases'
