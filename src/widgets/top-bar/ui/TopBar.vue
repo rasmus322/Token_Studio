@@ -14,7 +14,7 @@ defineProps<{ documentName: string }>()
   </div>
   <div class="doc">
     <span class="doc-name"> {{ documentName }} </span>
-    <span class="saved">
+    <span class="saved" role="status">
       <AppIcon name="check" :size="10" />
       Saved
     </span>
@@ -37,7 +37,7 @@ defineProps<{ documentName: string }>()
   grid-template-columns: 1fr 1fr;
   gap: 2px;
   padding: 5px;
-  border-radius: 8px;
+  border-radius: var(--app-radius-md);
   background: linear-gradient(135deg, var(--app-accent) 0%, #7c3aed 100%);
   box-shadow: inset 0 0 0 1px rgb(255 255 255 / 16%);
 
@@ -67,7 +67,7 @@ defineProps<{ documentName: string }>()
 .doc {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: var(--app-space-2);
   min-width: 0;
   padding-left: 16px;
   border-left: 1px solid var(--app-border);
