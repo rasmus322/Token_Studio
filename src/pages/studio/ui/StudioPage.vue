@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { TopBar } from '@widgets/top-bar'
 import StudioLayout from './StudioLayout.vue'
-import { DOCUMENT_NAME } from '@shared/config/constants.ts'
+import { DOCUMENT_NAME } from '@shared/config/constants'
 </script>
 
 <template>

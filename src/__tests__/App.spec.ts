@@ -2,7 +2,7 @@ import { describe, it, expect } from 'vitest'
 
 import { mount } from '@vue/test-utils'
 import App from '../app/App.vue'
-import { APP_NAME, DOCUMENT_NAME } from '@/shared/config/constants.ts'
+import { APP_NAME, DOCUMENT_NAME } from '@/shared/config/constants'
 
 describe('App', () => {
   it('renders the three panel shell', () => {
