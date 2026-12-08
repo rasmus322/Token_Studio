@@ -1,6 +1,6 @@
 <script lang="ts" setup>
 import { APP_NAME } from '@shared/config/constants'
-import AppIcon from '@shared/ui/AppIcon.vue'
+import { AppIcon } from '@shared/ui'
 
 defineProps<{ documentName: string }>()
 </script>
@@ -10,10 +10,10 @@ defineProps<{ documentName: string }>()
     <div class="brand-mark" aria-hidden="true">
       <span></span><span></span><span></span><span></span>
     </div>
-    <span class="brand-name"> {{ APP_NAME }} </span>
+    <span class="brand-name">{{ APP_NAME }}</span>
   </div>
   <div class="doc">
-    <span class="doc-name"> {{ documentName }} </span>
+    <span class="doc-name">{{ documentName }}</span>
     <span class="saved" role="status">
       <AppIcon name="check" :size="10" />
       Saved
