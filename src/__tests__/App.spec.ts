@@ -4,8 +4,11 @@ import { mount } from '@vue/test-utils'
 import App from '../app/App.vue'
 
 describe('App', () => {
-  it('mounts renders properly', () => {
+  it('renders the three panel shell', () => {
     const wrapper = mount(App)
-    expect(wrapper.text()).toContain('Studio Page')
+
+    expect(wrapper.find('aside[aria-label="Tokens"').exists()).toBe(true)
+    expect(wrapper.find('main[aria-label="Preview"').exists()).toBe(true)
+    expect(wrapper.find('aside[aria-label="Inspector"').exists()).toBe(true)
   })
 })
