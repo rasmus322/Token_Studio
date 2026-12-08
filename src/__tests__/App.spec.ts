@@ -6,9 +6,12 @@ import App from '../app/App.vue'
 describe('App', () => {
   it('renders the three panel shell', () => {
     const wrapper = mount(App)
+    const workspace = wrapper.find('.workspace')
 
-    expect(wrapper.find('aside[aria-label="Tokens"').exists()).toBe(true)
-    expect(wrapper.find('main[aria-label="Preview"').exists()).toBe(true)
-    expect(wrapper.find('aside[aria-label="Inspector"').exists()).toBe(true)
+    expect(workspace.exists()).toBe(true)
+    expect(workspace.findAll('aside, main')).toHaveLength(3)
+    expect(wrapper.find('aside[aria-label="Tokens"]').exists()).toBe(true)
+    expect(wrapper.find('main[aria-label="Preview"]').exists()).toBe(true)
+    expect(wrapper.find('aside[aria-label="Inspector"]').exists()).toBe(true)
   })
 })
