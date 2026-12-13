@@ -1,7 +1,7 @@
 <script lang="ts" setup>
 import type { IconName } from './model/iconNames'
 
-withDefaults(defineProps<{ name: IconName; size?: number }>(), { size: 16 })
+const { name, size = 16 } = defineProps<{ name: IconName; size?: number }>()
 </script>
 
 <template>
