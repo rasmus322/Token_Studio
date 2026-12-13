@@ -178,3 +178,15 @@
   --p-shadow-lg: 0 16px 40px rgba(15, 23, 42, 0.12),
     0 4px 12px rgba(15, 23, 42, 0.05);
 }
+
+/* ============================================================
+   Extension beyond the visual template.
+   Weights are used across the chrome but the template did not
+   tokenize them.
+   ============================================================ */
+
+:root {
+  --app-weight-medium: 550;
+  --app-weight-semibold: 650;
+  --app-weight-bold: 700;
+}
