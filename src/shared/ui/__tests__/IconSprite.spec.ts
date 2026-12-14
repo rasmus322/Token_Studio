@@ -2,7 +2,7 @@ import { describe, it, expect } from 'vitest'
 import { mount } from '@vue/test-utils'
 
 import IconSprite from '../IconSprite.vue'
-import { ICON_NAMES } from '../model/iconNames.ts'
+import { ICON_NAMES } from '../model/iconNames'
 
 describe('IconSprite', () => {
   it('defines a symbol for every icon name', () => {
