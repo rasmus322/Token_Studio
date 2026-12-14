@@ -1,12 +1,13 @@
 <script setup lang="ts">
-import { TopBar } from '@widgets/top-bar'
-import { TokenTree } from '@widgets/token-tree/index.ts'
 import { DOCUMENT_NAME } from '@shared/config/constants'
+import { TopBar } from '@widgets/top-bar'
+import { TokenTree } from '@widgets/token-tree'
+import { PreviewCanvas } from '@widgets/preview-canvas'
 
 import StudioLayout from './StudioLayout.vue'
-import { useStudioUI } from '../model/useStudioUI.ts'
+import { useStudioUi } from '../model/useStudioUi'
 
-const { selectedTokenId, selectToken } = useStudioUI()
+const { selectedTokenId, selectToken } = useStudioUi()
 </script>
 
 <template>
@@ -18,7 +19,9 @@ const { selectedTokenId, selectToken } = useStudioUI()
     <template #tree>
       <TokenTree :selected-id="selectedTokenId" @select="selectToken" />
     </template>
+
+    <template #canvas>
+      <PreviewCanvas />
+    </template>
   </StudioLayout>
 </template>
-
-<style scoped></style>
